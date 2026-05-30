@@ -60,8 +60,8 @@ jobs:
         with:
           name: python-app
       
-      - name: Login to Azure
-        uses: azure/login@v2
+      - name: Azure Login
+        uses: Azure/login@v3.0.0
         with:
           client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_F35C471D9668428EB4E4ADC9F3F8D5F1 }}
           tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_A3D01E59D8714CFBA8DC68F7C3BBFD0A }}
